@@ -1,5 +1,7 @@
 # SOS Antiveneno - Hospitais com Soro Antiveneno no Brasil
 
+**[Abrir o app](https://soroja.vercel.app)**
+
 Aplicativo web mobile-first para encontrar o hospital mais próximo com soro antiveneno (PESA - Pontos Estratégicos de Soro Antiveneno).
 
 ## O que é?
